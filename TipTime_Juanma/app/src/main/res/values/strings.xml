@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tip Time Juanma</string>
+    <string name="calculate_tip">Calcular propina</string>
+    <string name="bill_amount">Importe de la cuenta</string>
+    <string name="how_was_the_service">Porcentaje de propina</string>
+    <string name="round_up_tip">¿Redondear propina?</string>
+    <string name="tip_amount">Propina: %s</string>
+</resources>
